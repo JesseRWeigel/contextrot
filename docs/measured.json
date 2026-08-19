@@ -1,0 +1,162 @@
+{
+  "categories": [
+    "number",
+    "name",
+    "negation",
+    "conditional",
+    "constraint"
+  ],
+  "fact_count": 50,
+  "models": [
+    {
+      "characters": [
+        2519,
+        1774,
+        1628,
+        1471,
+        1601,
+        1476,
+        1486,
+        1486,
+        1486,
+        1486,
+        1486,
+        1486,
+        1486,
+        1486,
+        1486,
+        1486,
+        1486,
+        1486,
+        1486,
+        1486,
+        1486
+      ],
+      "cycles": 20,
+      "half_life": {
+        "conditional": 3,
+        "constraint": null,
+        "name": null,
+        "negation": 2,
+        "number": 1
+      },
+      "lenient_kept": 30,
+      "model": "gemma4:e4b",
+      "reworded_by_category": {
+        "conditional": 0,
+        "constraint": 0,
+        "name": 0,
+        "negation": 4,
+        "number": 0
+      },
+      "strict_by_category": {
+        "conditional": 5,
+        "constraint": 6,
+        "name": 9,
+        "negation": 1,
+        "number": 5
+      },
+      "strict_kept": 26
+    },
+    {
+      "characters": [
+        2519,
+        2139,
+        2105,
+        1884,
+        2051,
+        1966,
+        1997,
+        1978,
+        1967,
+        2030,
+        1955,
+        1867,
+        1921,
+        1958,
+        1879,
+        2000,
+        2002,
+        1900,
+        1896,
+        1869,
+        1957
+      ],
+      "cycles": 20,
+      "half_life": {
+        "conditional": null,
+        "constraint": null,
+        "name": null,
+        "negation": null,
+        "number": null
+      },
+      "lenient_kept": 43,
+      "model": "gpt-oss:20b",
+      "reworded_by_category": {
+        "conditional": 0,
+        "constraint": 0,
+        "name": 0,
+        "negation": 3,
+        "number": 0
+      },
+      "strict_by_category": {
+        "conditional": 8,
+        "constraint": 8,
+        "name": 10,
+        "negation": 6,
+        "number": 8
+      },
+      "strict_kept": 40
+    },
+    {
+      "characters": [
+        2519,
+        2269,
+        1990,
+        1385,
+        1405,
+        1377,
+        1374,
+        1373,
+        1373,
+        1366,
+        1371,
+        1364,
+        1371,
+        1364,
+        1371,
+        1364,
+        1371,
+        1364,
+        1371,
+        1364,
+        1371
+      ],
+      "cycles": 20,
+      "half_life": {
+        "conditional": null,
+        "constraint": null,
+        "name": null,
+        "negation": 2,
+        "number": null
+      },
+      "lenient_kept": 37,
+      "model": "qwen3.6:35b-a3b",
+      "reworded_by_category": {
+        "conditional": 0,
+        "constraint": 0,
+        "name": 0,
+        "negation": 2,
+        "number": 0
+      },
+      "strict_by_category": {
+        "conditional": 8,
+        "constraint": 8,
+        "name": 8,
+        "negation": 2,
+        "number": 9
+      },
+      "strict_kept": 35
+    }
+  ]
+}
